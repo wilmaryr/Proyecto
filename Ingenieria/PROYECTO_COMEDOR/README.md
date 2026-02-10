@@ -2,7 +2,7 @@
 Esto es un proyecto de programación y gestión de proyectos para el curso de Ingeniería del Software (IS) con el objetivo de desarrollar un sistema de software que automatice la gestión del comedor universitario de la Universidad Central de Venezuela (UCV).
 
 # Integrantes
-- Wilmary Rodriguez, C.I. 30849360
+- Wilmary Rodriguez, C.I. 30.849.360
 - Daniel Bonafina, C.I. 31.866.942
 - Andrea Gonzalez, C.I. 29.922.889
 - Daniel Gonzalez, C.I. 32.565.857
